@@ -1,0 +1,25 @@
+# Python cache files — never commit these
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Habit data file — user-specific, not part of source code
+habits.json
+
+# Test temporary files
+test_tmp_habits.json
+
+# Virtual environments
+venv/
+env/
+.venv/
+
+# VS Code settings
+.vscode/
+
+# macOS system files
+.DS_Store
+
+# Windows system files
+Thumbs.db
